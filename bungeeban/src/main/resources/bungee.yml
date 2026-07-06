@@ -1,0 +1,5 @@
+name: BungeeBan
+main: net.bungeeban.BungeeBan
+version: "1.1.0"
+author: Toi
+description: Plugin de ban / ban-ip persistant (joueurs en ligne ou hors-ligne), durées et bans permanents.

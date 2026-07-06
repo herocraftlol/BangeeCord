@@ -1,0 +1,33 @@
+# ================================
+#   BungeeBan - Configuration
+# ================================
+
+messages:
+  no-permission: "&cTu n'as pas la permission d'utiliser cette commande."
+  player-not-found: "&cImpossible de trouver ce joueur (jamais connu sur ce réseau)."
+  usage-ban: "&cUsage: /ban <joueur> [durée] [raison]"
+  usage-banip: "&cUsage: /banip <joueur|ip> [durée] [raison]"
+  usage-unban: "&cUsage: /unban <joueur>"
+  usage-unbanip: "&cUsage: /unbanip <joueur|ip>"
+  invalid-duration: "&cDurée invalide. Exemples valides: 30m, 2h, 7d, 1d12h, perm"
+  ban-success: "&aLe joueur &e%player% &aa été banni. Durée: &e%duration% &a| Raison: &e%reason%"
+  banip-success: "&aLe joueur/IP &e%player% &aa été banni-IP. Durée: &e%duration% &a| Raison: &e%reason%"
+  unban-success: "&aLe joueur &e%player% &an'est plus banni."
+  unbanip-success: "&aL'IP de &e%player% &an'est plus bannie."
+  not-banned: "&cCe joueur/IP n'est pas banni."
+  already-banned: "&cCe joueur/IP est déjà banni."
+  kick-message-temp: |
+    &c&lVous êtes banni de ce serveur
+    &7Raison: &f%reason%
+    &7Expire dans: &f%remaining%
+    &7Banni par: &f%staff%
+  kick-message-perm: |
+    &c&lVous êtes banni définitivement de ce serveur
+    &7Raison: &f%reason%
+    &7Banni par: &f%staff%
+  banlist-header: "&6=== Liste des bans (%count%) ==="
+  banlist-entry: "&e%name% &7- %reason% &7(%expiry%)"
+  console-only-warning: "&7(Astuce: la console peut aussi utiliser ces commandes)"
+
+# Durée par défaut si aucune n'est précisée (en plus de "perm")
+default-duration: "perm"
