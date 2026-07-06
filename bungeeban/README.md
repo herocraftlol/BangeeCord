@@ -1,9 +1,29 @@
 # BungeeBan v1.1.0
 
-Plugin BungeeCord permettant de bannir un joueur **par nom** (`/ban`) ou **par IP** (`/banip`),
-qu'il soit **en ligne ou hors-ligne**, avec des durées personnalisées ou des bans permanents.
+**Plugin de gestion de bans pour BungeeCord et Waterfall**
 
-## Compilation
+BungeeBan te permet de bannir les joueurs de ton réseau Minecraft de manière simple et efficace. Que le joueur soit en ligne ou hors-ligne, tu peux le bannir par son pseudo ou par son adresse IP, avec des durées personnalisées ou indéfiniment.
+
+## Fonctionnalités principales
+
+- **Ban par pseudo** — Utilise `/ban` pour bannir un joueur directement
+- **Ban par IP** — Utilise `/banip` pour bannir une adresse IP ou un joueur par son IP
+- **Bans temporaires ou permanents** — Définis la durée du ban (secondes, minutes, heures, jours, semaines, mois, années) ou utilise `perm` pour un ban définitif
+- **Historique des joueurs** — Le plugin mémorise les joueurs qui se sont déjà connectés, permettant de bannir même ceux qui sont hors-ligne
+- **Kick automatique** — Les joueurs en ligne sont automatiquement kickés lors du ban
+- **Gestion des multi-comptes** — Kick tous les joueurs partageant la même adresse IP
+
+## Téléchargement
+
+📥 **Version actuelle :** [BungeeBan-1.1.0.jar](https://github.com/herocraftlol/BangeeCord/releases/download/v1.1.0/BungeeBan-1.1.0.jar)
+
+## Installation
+
+1. Télécharge le fichier `BungeeBan-1.1.0.jar`
+2. Place-le dans le dossier `plugins/` de ton proxy BungeeCord ou Waterfall
+3. Redémarre le proxy
+
+## Compilation depuis les sources
 
 Prérequis : Java 17+ et Maven.
 
@@ -12,11 +32,7 @@ cd bungeeban
 mvn clean package
 ```
 
-Le jar final se trouve dans `target/BungeeBan.jar`. Place-le dans le dossier `plugins/` de ton
-proxy BungeeCord (ou Waterfall), puis redémarre le proxy.
-
-> Le pom.xml compile contre `waterfall-api:1.21-R0.1-SNAPSHOT`. Compatible avec les clients Minecraft
-> 1.21+.
+Le fichier `BungeeBan.jar` sera généré dans `target/`.
 
 ## Commandes
 
